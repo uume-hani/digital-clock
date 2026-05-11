@@ -1,0 +1,12 @@
+body{
+    background-image:linear-gradient(plum,pink,grey);
+    background-repeat: no-repeat;
+height: 800px;
+text-align:center;
+overflow:hidden;
+}
+.time{
+    color:pink;
+    font-family:arial;
+    
+}
